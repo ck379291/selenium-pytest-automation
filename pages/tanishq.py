@@ -1,5 +1,5 @@
 from utils.csv_writer import write_csv
-class FABINDIA:
+class TANISHQ:
     def __init__(self,page):
         self.page=page
         self.search_input = page.locator('//div[@class="flex justify-center"]/input')
