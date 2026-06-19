@@ -14,5 +14,8 @@ def test_fabindia(page):
         for row in csv_reader:
             city=row[0].strip()
             print(city)
-            tanishq.search_bars(city)
+            success = tanishq.search_bars(city)
+            if not success:
+                print("Skipping city due to search failure")
+                continue
             tanishq.process_all_store()

@@ -34,8 +34,8 @@ def write_csv(data):
                     "",                    # EMAIL
                     "https://www.clarins.in/find-a-store-spa",                   # WEB
                     data["opening"],                    # OPENING
-                    data["url"],                    # LAT
-                    "",                    # LONG
+                    data["lat"],                    # LAT
+                    data["long"],                    # LONG
                     "",          # SOURCE
                     "",                    # GEO_LVL
                     "",                    # REMARKS
@@ -48,7 +48,7 @@ def write_csv(data):
                     "",                    # MMI_ID
                     "",                    # BATCH_LAT
                     "",                    # BATCH_LONG
-                    data["url"],            # PAGE_URL
+                    "",            # PAGE_URL
                     data["payments"],                    # PAYMENT
                     data["parking"],                    # PARKING
                     "",                    # LANDMARK
